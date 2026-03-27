@@ -50,11 +50,11 @@ export default function InteractionScreen({ onNext }) {
           Do you want to see this message?
         </motion.h2>
 
-        <div className="flex flex-col sm:flex-row gap-6 items-center justify-center w-full min-h-[120px] relative z-20">
+        <div className="flex flex-col sm:flex-row gap-4 items-center justify-center w-full min-h-[120px] relative z-20">
           <motion.button
             onClick={handleYes}
             aria-label="Proceed to the message"
-            className="px-10 py-4 bg-warm-text text-warm-bg rounded-full text-sm font-medium tracking-wide hover:bg-[#1A1816] transition-colors shadow-lg shadow-warm-text/10 active:scale-95 focus:outline-none"
+            className="w-[200px] h-14 bg-warm-text text-warm-bg rounded-full text-sm font-medium tracking-wide hover:bg-[#1A1816] transition-colors shadow-lg shadow-warm-text/10 active:scale-95 focus:outline-none flex items-center justify-center"
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1.5, duration: 1.5, ease: cinematicEase }}
@@ -64,7 +64,7 @@ export default function InteractionScreen({ onNext }) {
 
           {noClicks < 2 && (
             <motion.div
-              className="absolute sm:relative"
+              className="relative w-[200px] h-14 mt-2 sm:mt-0"
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.8, duration: 1.5, ease: cinematicEase }}
@@ -73,7 +73,7 @@ export default function InteractionScreen({ onNext }) {
                 onClick={handleNoClick}
                 animate={noControls}
                 aria-label="Maybe later"
-                className="w-full h-full px-8 py-4 bg-warm-surface text-warm-muted rounded-full text-sm font-medium hover:bg-warm-surface-hover transition-colors cursor-pointer focus:outline-none"
+                className="w-full h-full bg-warm-surface text-warm-muted rounded-full text-sm font-medium hover:bg-warm-surface-hover transition-colors cursor-pointer focus:outline-none border border-warm-accent/10 flex items-center justify-center"
               >
                 Maybe later
               </motion.button>
